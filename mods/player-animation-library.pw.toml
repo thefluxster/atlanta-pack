@@ -1,13 +1,13 @@
 name = "Player Animation Library"
-filename = "PlayerAnimationLibMerged-1.2.9+mc.26.3.jar"
+filename = "PlayerAnimationLibMerged-1.3.1+mc.26.x.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ha1mEyJS/versions/lQIjpkZc/PlayerAnimationLibMerged-1.2.9%2Bmc.26.3.jar"
+url = "https://cdn.modrinth.com/data/ha1mEyJS/versions/akwsPdPB/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar"
 hash-format = "sha512"
-hash = "8b2644fb5e593cd85d4859c2e78aefa494a818f6a8b62ae85d92de98c73bc80cd2a61d2d9e90b2e094b49e8ec715b5dc8cc23442e38b6cbb3ba797eb34bdd979"
+hash = "ef07a223087c2c2669a98544414700b3b6f13cc808520dda518ab26edc78bdc78874cbedfabd8382e3e51ea3e0dcad25183ad9b46a4fcf5d0d7a78d08a2cba62"
 
 [update]
 [update.modrinth]
 mod-id = "ha1mEyJS"
-version = "lQIjpkZc"
+version = "akwsPdPB"
