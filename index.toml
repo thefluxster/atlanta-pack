@@ -28,7 +28,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "6bed3d935e2f950846ed0b3531d6f3cbb37af5b2f14bb32242846a4b606020f8"
+hash = "6b56a99cb143b931610a72877440284a10a2808ebf33fdda8f087f70c15725a3"
 metafile = true
 
 [[files]]
